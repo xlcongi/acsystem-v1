@@ -1,0 +1,10 @@
+# 智能软件研发协作系统依赖项
+
+# 核心依赖
+pyautogen==0.2.27
+streamlit==1.36.0
+python-dotenv==1.0.0
+matplotlib==3.9.0
+
+# 可选依赖
+docker==7.0.0
